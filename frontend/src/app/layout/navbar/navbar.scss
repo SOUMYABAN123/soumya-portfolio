@@ -1,0 +1,13 @@
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  padding: 1rem 8%;
+  background: #0f172a;
+  color: white;
+
+  .links a {
+    margin-left: 1.5rem;
+    text-decoration: none;
+    color: white;
+  }
+}
